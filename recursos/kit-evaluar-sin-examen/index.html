@@ -313,18 +313,28 @@ function dmEnviar() {
   form.append('email_address_check', '');
   form.append('locale', 'es');
 
-  fetch('https://9a7395d6.sibforms.com/serve/MUIFAGinb1SNUH0u0rIiVMVvZakr29bGBRTgABGCLiVXN6oC9Ku8rTg_zti2K08ORTczqzBv6xfA610Aq1rWysy7uEoGQQBo4KDFJbWZ-4_J416lM0YSmEnChmQHAp_wLBk8LbVo0m3d6jebcCjekS0-UZbCR0Qbn7LeGyq6-BiFIjDLRZeSfsnpQls4DKutEwnQq_7YfbMPjrs1cg==', {
+  fetch('https://9a7395d6.sibforms.com/serve/MUIFAGinb1SNUH0u0rIiVMVvZakr29bGBRTgABGCLiVXN6oC9Ku8rTg_zti2K08ORTczqzBv6xfA610Aq1rWysy7uEoGQQBo4KDFJbWZ-4_J416lM0YSmEnChmQHAp_wLBk8LbVo0m3d6jebcCjekS0-UZbCR0Qbn7LeGyq6-BiFIjDLRZeSfsnpQls4DKutEwnQq_7YfbMPjrs1cg==?isAjax=1', {
     method: 'POST',
-    body: form,
-    mode: 'no-cors'
-  }).then(function() {
-    mostrarPaso2();
+    body: form
+  /* Antes iba con mode:'no-cors' y mostraba el paso 2 pasara lo que pasara: si Brevo
+     rechazaba el alta, nadie se enteraba (el mismo fallo que el popup tuvo hasta el 19/08).
+     Brevo admite CORS desde davidmateos.com y con ?isAjax=1 contesta en JSON, así que se
+     lee la respuesta. La descarga no se bloquea nunca: solo se avisa de que el alta falló. */
+  }).then(function(r) { return r.json(); }).then(function(d) {
+    mostrarPaso2(!(d && d.success));
   }).catch(function() {
-    mostrarPaso2();
+    mostrarPaso2(true);
   });
 }
 
-function mostrarPaso2() {
+function mostrarPaso2(falloAlta) {
+  if (falloAlta && !document.getElementById('dm-fallo-alta')) {
+    var aviso = document.createElement('p');
+    aviso.id = 'dm-fallo-alta';
+    aviso.style.color = '#c0392b';
+    aviso.textContent = 'No hemos podido apuntar tu correo. Puedes descargar el recurso igualmente.';
+    document.getElementById('dm-paso2').insertBefore(aviso, document.getElementById('dm-paso2').firstChild);
+  }
   document.getElementById('dm-paso1').style.display = 'none';
   document.getElementById('dm-paso2').style.display = 'block';
 }
