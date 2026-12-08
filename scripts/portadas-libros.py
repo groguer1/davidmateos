@@ -15,6 +15,7 @@ Si duda, NO pone nada y lo lista: una portada equivocada es un dato falso.
   python3 scripts/portadas-libros.py --bajar           descarga el feed (65 MB) a /tmp
   python3 scripts/portadas-libros.py                    muestra lo que haría
   python3 scripts/portadas-libros.py --aplicar [fich]   escribe (todas las páginas o una)
+  python3 scripts/portadas-libros.py --sin-book-item [--aplicar]   páginas sin book-item: portada junto al botón
 Es idempotente: un libro que ya lleva portada se salta.
 """
 import csv, glob, gzip, html, json, os, re, sys, unicodedata, urllib.parse, subprocess
@@ -108,9 +109,62 @@ def tag_img(r, titulo):
     return (f'<img class="book-cover" src="{html.escape(src)}" '
             f'alt="Portada de «{html.escape(titulo)}»" width="84" height="126" loading="lazy" decoding="async">')
 
+CSS2 = (".book-buy.con-portada { display: flex; align-items: center; gap: 0.9rem; flex-wrap: wrap; }\n"
+        ".book-buy .book-cover { width: 56px; height: auto; border-radius: 3px; "
+        "box-shadow: 0 2px 5px rgba(0,0,0,.15); background: #fff; flex: none; }\n")
+
+def sueltos_buy(ruta, idx, aplicar):
+    """Páginas sin <div class="book-item">: la portada va dentro del <p class="book-buy">."""
+    s = open(ruta, encoding="utf-8").read()
+    n = [0, 0]
+    def pon(m):
+        p = m.group(0)
+        n[0] += 1
+        if "book-cover" in p:
+            return p
+        t = re.search(r"Ver (?:«(.*?)»|los libros de (.*?)) en Amazon", p)
+        k = re.search(r'amazon\.es/s\?k=([^&"]+)', p)
+        if not t or not k:
+            return p
+        titulo = html.unescape(t.group(1) or t.group(2))
+        consulta = urllib.parse.unquote_plus(html.unescape(k.group(1)))
+        r, motivo = elegir(titulo, autor_de(titulo, consulta), idx)
+        if not r:
+            print(f"  --  {ruta} · {titulo} [{autor_de(titulo, consulta)}]: {motivo}")
+            return p
+        print(f"  OK  {ruta} · {titulo} → {r['product_name']} ({r['ean']}, {motivo})")
+        n[1] += 1
+        img = tag_img(r, titulo).replace('width="84" height="126"', 'width="56" height="84"')
+        return p.replace('<p class="book-buy">', '<p class="book-buy con-portada">' + img, 1)
+    s2 = re.sub(r'<p class="book-buy">.*?</p>', pon, s, flags=re.S)
+    if s2 != s and ".book-buy .book-cover" not in s2:
+        s2 = s2.replace("</style>", CSS2 + "</style>", 1)
+    if aplicar and s2 != s:
+        open(ruta, "w", encoding="utf-8").write(s2)
+    return n
+
 def main():
     if "--bajar" in sys.argv:
         return bajar()
+    if "--sin-book-item" in sys.argv:
+        pags = [a for a in sys.argv[1:] if a.endswith(".html")] or sorted(
+            f for f in glob.glob("blog/*.html") + glob.glob("*.html")
+            if 'class="book-buy"' in (c := open(f, encoding="utf-8").read()) and 'class="book-item"' not in c)
+        aps = set()
+        for f in pags:
+            c = open(f, encoding="utf-8").read()
+            for p in re.findall(r'<p class="book-buy">.*?</p>', c, flags=re.S):
+                t = re.search(r"Ver (?:«(.*?)»|los libros de (.*?)) en Amazon", p); k = re.search(r'amazon\.es/s\?k=([^&"]+)', p)
+                if t and k:
+                    a = autor_de(html.unescape(t.group(1) or t.group(2)), urllib.parse.unquote_plus(html.unescape(k.group(1)))).split()
+                    aps.update(a[-1:])
+        idx = cargar(aps)
+        tot = [0, 0]
+        for f in pags:
+            a, b = sueltos_buy(f, idx, "--aplicar" in sys.argv)
+            tot[0] += a; tot[1] += b
+        print(f"\n{tot[1]} portadas de {tot[0]} botones en {len(pags)} páginas" + ("" if "--aplicar" in sys.argv else " (simulación)"))
+        return
     aplicar = "--aplicar" in sys.argv
     sueltos = [a for a in sys.argv[1:] if a.endswith(".html")]
     paginas = sueltos or sorted(f for f in glob.glob("blog/*.html") + glob.glob("*.html")
