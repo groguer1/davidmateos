@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Añade, junto al «Ver en Amazon» de cada libro, un segundo enlace «en otra librería» (Casa del Libro por Awin).
 
-Prueba empezada el 8/12/2026 en unas pocas páginas (PAGINAS). Si da ventas, se amplía a más.
+Prueba empezada el 8/12/2026 en cuatro páginas y ampliada ese mismo día a todas las que llevan Amazon.
 Condiciones del programa de Casa del Libro (ver AFILIADOS.md):
   · no se puede usar el nombre «Casa del Libro» en una publicación editorial sin autorización:
     por eso el enlace dice «en otra librería»;
@@ -13,14 +13,11 @@ El clickref lleva el nombre de la página, para ver en Awin de cuál viene cada 
   python3 scripts/enlaces-libreria.py --aplicar  escribe los cambios
 Es idempotente: un libro que ya lleva el enlace se salta.
 """
-import html, re, sys, urllib.parse
+import glob, html, re, sys, urllib.parse
 
-PAGINAS = [
-    "blog/libros-juegos-del-hambre-en-orden.html",
-    "blog/libros-como-percy-jackson.html",
-    "blog/libros-como-diario-de-greg.html",
-    "blog/libros-cronicas-de-narnia-en-orden.html",
-]
+# Desde el 8/12/2026, todos los artículos con botón de Amazon (la prueba empezó en cuatro).
+PAGINAS = sorted(f for f in glob.glob("blog/*.html") + glob.glob("*.html")
+                 if 'class="book-buy"' in open(f, encoding="utf-8").read())
 AVISO_VIEJO = ('<p class="aviso-afiliado">En calidad de Afiliado de Amazon, obtengo ingresos por las compras '
                'adscritas que cumplen los requisitos aplicables.</p>')
 AVISO_NUEVO = AVISO_VIEJO[:-4] + ' Los enlaces «en otra librería» también son de afiliado.</p>'
