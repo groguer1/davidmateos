@@ -57,6 +57,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .highlight-box { background: var(--cream-dark); border-left: 4px solid var(--amber); padding: 1.25rem 1.5rem; border-radius: 0 8px 8px 0; margin: 1.5rem 0; }
 .highlight-box p { margin: 0; font-style: italic; }
 .book-item { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 1.25rem 1.5rem; margin: 1rem 0; }
+.book-item .book-cover { float: left; width: 84px; height: auto; margin: 0.15rem 1.1rem 0.5rem 0; border-radius: 4px; box-shadow: 0 2px 6px rgba(0,0,0,.15); background: #fff; }
+.book-item::after { content: ''; display: block; clear: both; }
+@media (max-width: 520px) { .book-item .book-cover { width: 64px; margin-right: 0.8rem; } }
 .book-item h3 { margin: 0 0 0.4rem; color: var(--brown); }
 .book-item .book-meta { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.6rem; }
 .book-item p { margin: 0; font-size: 0.95rem; }
@@ -180,18 +183,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <h2>Guardianes de la Ciudadela en orden</h2>
 <p class="aviso-afiliado">En calidad de Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables. Los enlaces «en otra librería» también son de afiliado.</p>
 <div class="book-item">
+<img class="book-cover" src="https://images2.productserve.com/?w=240&amp;h=360&amp;bg=white&amp;trim=5&amp;t=letterbox&amp;url=ssl%3Aimagessl.casadellibro.com%2Fa%2Fl%2Ft7%2F98%2F9791387871598.jpg&amp;feedId=48869&amp;k=c5173325a04daabda32c5effca713e55529d1549" alt="Portada de «El bestiario de Axlin»" width="84" height="126" loading="lazy" decoding="async">
 <h3>1. El bestiario de Axlin</h3>
 <div class="book-meta">Abril de 2018 · Montena</div>
 <p>Axlin es la escriba de su aldea, la única que sabe leer y escribir. Cuando descubre que cada aldea sufre monstruos distintos, y que hay criaturas ante las que no sabe defenderse, se propone recoger todo lo que se sabe de ellas en un libro. Para eso sale de casa y recorre los caminos.</p>
     <p class="book-buy"><a href="https://www.amazon.es/s?k=El+bestiario+de+Axlin+Laura+Gallego&amp;i=stripbooks&amp;tag=letrasespanol-21" target="_blank" rel="sponsored nofollow noopener">Ver «El bestiario de Axlin» en Amazon →</a> · <a href="https://www.awin1.com/cread.php?awinmid=21491&amp;awinaffid=3033279&amp;clickref=dm-libros-guardianes-de-la-ciudadela-en-orden&amp;ued=https%3A%2F%2Fwww.casadellibro.com%2F%3Fquery%3DEl%2520bestiario%2520de%2520Axlin%2520Laura%2520Gallego" target="_blank" rel="sponsored nofollow noopener">en otra librería →</a></p>
   </div>
 <div class="book-item">
+<img class="book-cover" src="https://images2.productserve.com/?w=240&amp;h=360&amp;bg=white&amp;trim=5&amp;t=letterbox&amp;url=ssl%3Aimagessl.casadellibro.com%2Fa%2Fl%2Ft7%2F04%2F9791387871604.jpg&amp;feedId=48869&amp;k=dac40a05cf4de9453e4a0cbaa428a187671feb66" alt="Portada de «El secreto de Xein»" width="84" height="126" loading="lazy" decoding="async">
 <h3>2. El secreto de Xein</h3>
 <div class="book-meta">Noviembre de 2018 · Montena</div>
 <p>Axlin trabaja en la biblioteca de la Ciudadela y sigue con su bestiario mientras investiga por qué aparecen monstruos dentro de los muros. Xein se ha convertido en Guardián, y lo que ha aprendido en la Guardia no se lo puede contar a nadie, tampoco a ella.</p>
     <p class="book-buy"><a href="https://www.amazon.es/s?k=El+secreto+de+Xein+Laura+Gallego&amp;i=stripbooks&amp;tag=letrasespanol-21" target="_blank" rel="sponsored nofollow noopener">Ver «El secreto de Xein» en Amazon →</a> · <a href="https://www.awin1.com/cread.php?awinmid=21491&amp;awinaffid=3033279&amp;clickref=dm-libros-guardianes-de-la-ciudadela-en-orden&amp;ued=https%3A%2F%2Fwww.casadellibro.com%2F%3Fquery%3DEl%2520secreto%2520de%2520Xein%2520Laura%2520Gallego" target="_blank" rel="sponsored nofollow noopener">en otra librería →</a></p>
   </div>
 <div class="book-item">
+<img class="book-cover" src="https://images2.productserve.com/?w=240&amp;h=360&amp;bg=white&amp;trim=5&amp;t=letterbox&amp;url=ssl%3Aimagessl.casadellibro.com%2Fa%2Fl%2Ft7%2F11%2F9791387871611.jpg&amp;feedId=48869&amp;k=00dd0363f5c2453df3aab9e6f89f6ab836e50d1c" alt="Portada de «La misión de Rox»" width="84" height="126" loading="lazy" decoding="async">
 <h3>3. La misión de Rox</h3>
 <div class="book-meta">Marzo de 2019 · Montena</div>
 <p>Rox viaja al oeste en busca de una aldea perdida habitada por Guardianes. A la Ciudadela llegan supervivientes de todas partes y Xein es enviado a la Última Frontera, de donde pocos vuelven. Axlin decide ir a buscarlo. Cierra la trilogía.</p>
@@ -205,36 +211,42 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <p>Montena tiene la edición de cada libro y un <strong>estuche con los tres</strong> (2021). En 2022 sacó una <strong>edición escolar</strong> de cada uno en su colección Serie Infinita, y en mayo de 2026 salieron los tres en <strong>bolsillo</strong>, en Penguin Bolsillo. El texto es el mismo; cambia el formato y el precio.</p>
 <h2>¿Qué leer después de Guardianes de la Ciudadela?</h2>
 <div class="book-item">
+<img class="book-cover" src="https://images2.productserve.com/?w=240&amp;h=360&amp;bg=white&amp;trim=5&amp;t=letterbox&amp;url=ssl%3Aimagessl.casadellibro.com%2Fa%2Fl%2Ft7%2F97%2F9788467505597.jpg&amp;feedId=48869&amp;k=f48a26252759951b543a02fb242a16f5369c73de" alt="Portada de «Memorias de Idhún»" width="84" height="126" loading="lazy" decoding="async">
 <h3>1. Memorias de Idhún</h3>
 <div class="book-meta">Laura Gallego · SM</div>
 <p>Jack y Victoria son dos adolescentes que se unen a la Resistencia, un pequeño grupo que lucha contra el hechicero que ha conquistado Idhún, otro mundo. Es la saga más conocida de la autora y la más parecida en ambición.</p>
     <p class="book-buy"><a href="https://www.amazon.es/s?k=Memorias+de+Idh%C3%BAn+Laura+Gallego&amp;i=stripbooks&amp;tag=letrasespanol-21" target="_blank" rel="sponsored nofollow noopener">Ver «Memorias de Idhún» en Amazon →</a> · <a href="https://www.awin1.com/cread.php?awinmid=21491&amp;awinaffid=3033279&amp;clickref=dm-libros-guardianes-de-la-ciudadela-en-orden&amp;ued=https%3A%2F%2Fwww.casadellibro.com%2F%3Fquery%3DMemorias%2520de%2520Idh%25C3%25BAn%2520Laura%2520Gallego" target="_blank" rel="sponsored nofollow noopener">en otra librería →</a></p>
   </div>
 <div class="book-item">
+<img class="book-cover" src="https://images2.productserve.com/?w=240&amp;h=360&amp;bg=white&amp;trim=5&amp;t=letterbox&amp;url=ssl%3Aimagessl.casadellibro.com%2Fa%2Fl%2Ft7%2F07%2F9788467539707.jpg&amp;feedId=48869&amp;k=1f63cfca0aca139dc8d0d9ddd0e61a0beb36b146" alt="Portada de «Crónicas de la Torre»" width="84" height="126" loading="lazy" decoding="async">
 <h3>2. Crónicas de la Torre</h3>
 <div class="book-meta">Laura Gallego · SM</div>
 <p>Dana se va de su casa para ser aprendiz de un mago en una torre aislada, en el Valle de los Lobos. Son cuatro libros más cortos que los de Axlin y es una buena forma de seguir con la autora.</p>
     <p class="book-buy"><a href="https://www.amazon.es/s?k=Cr%C3%B3nicas+de+la+Torre+El+Valle+de+los+Lobos+Laura+Gallego&amp;i=stripbooks&amp;tag=letrasespanol-21" target="_blank" rel="sponsored nofollow noopener">Ver «Crónicas de la Torre» en Amazon →</a> · <a href="https://www.awin1.com/cread.php?awinmid=21491&amp;awinaffid=3033279&amp;clickref=dm-libros-guardianes-de-la-ciudadela-en-orden&amp;ued=https%3A%2F%2Fwww.casadellibro.com%2F%3Fquery%3DCr%25C3%25B3nicas%2520de%2520la%2520Torre%2520El%2520Valle%2520de%2520los%2520Lobos%2520Laura%2520Gallego" target="_blank" rel="sponsored nofollow noopener">en otra librería →</a></p>
   </div>
 <div class="book-item">
+<img class="book-cover" src="https://images2.productserve.com/?w=240&amp;h=360&amp;bg=white&amp;trim=5&amp;t=letterbox&amp;url=ssl%3Aimagessl.casadellibro.com%2Fa%2Fl%2Ft7%2F96%2F9788418002496.jpg&amp;feedId=48869&amp;k=b83ff40e172ca23acbd3dfe283a19887967ed5e5" alt="Portada de «Sombra y hueso»" width="84" height="126" loading="lazy" decoding="async">
 <h3>3. Sombra y hueso</h3>
 <div class="book-meta">Leigh Bardugo · Hidra</div>
 <p>Alina es una huérfana del ejército de Ravka, un país partido por una franja de oscuridad llena de criaturas. Al descubrir que tiene un poder que puede destruirla, entra en el mundo de los Grisha.</p>
     <p class="book-buy"><a href="https://www.amazon.es/s?k=Sombra+y+hueso+Leigh+Bardugo&amp;i=stripbooks&amp;tag=letrasespanol-21" target="_blank" rel="sponsored nofollow noopener">Ver «Sombra y hueso» en Amazon →</a> · <a href="https://www.awin1.com/cread.php?awinmid=21491&amp;awinaffid=3033279&amp;clickref=dm-libros-guardianes-de-la-ciudadela-en-orden&amp;ued=https%3A%2F%2Fwww.casadellibro.com%2F%3Fquery%3DSombra%2520y%2520hueso%2520Leigh%2520Bardugo" target="_blank" rel="sponsored nofollow noopener">en otra librería →</a></p>
   </div>
 <div class="book-item">
+<img class="book-cover" src="https://images2.productserve.com/?w=240&amp;h=360&amp;bg=white&amp;trim=5&amp;t=letterbox&amp;url=ssl%3Aimagessl.casadellibro.com%2Fa%2Fl%2Ft7%2F06%2F9788410163706.jpg&amp;feedId=48869&amp;k=51fda34e7d5fff35caa2cc4a1a0f472545e192fd" alt="Portada de «Trono de cristal»" width="84" height="126" loading="lazy" decoding="async">
 <h3>4. Trono de cristal</h3>
 <div class="book-meta">Sarah J. Maas · Hidra</div>
 <p>Celaena es una asesina condenada a trabajar en unas minas. El príncipe le ofrece la libertad si gana un torneo para ser la campeona del rey. Es más adulta en tono, mejor a partir de los catorce o quince.</p>
     <p class="book-buy"><a href="https://www.amazon.es/s?k=Trono+de+cristal+Sarah+J.+Maas&amp;i=stripbooks&amp;tag=letrasespanol-21" target="_blank" rel="sponsored nofollow noopener">Ver «Trono de cristal» en Amazon →</a> · <a href="https://www.awin1.com/cread.php?awinmid=21491&amp;awinaffid=3033279&amp;clickref=dm-libros-guardianes-de-la-ciudadela-en-orden&amp;ued=https%3A%2F%2Fwww.casadellibro.com%2F%3Fquery%3DTrono%2520de%2520cristal%2520Sarah%2520J.%2520Maas" target="_blank" rel="sponsored nofollow noopener">en otra librería →</a></p>
   </div>
 <div class="book-item">
+<img class="book-cover" src="https://images2.productserve.com/?w=240&amp;h=360&amp;bg=white&amp;trim=5&amp;t=letterbox&amp;url=ssl%3Aimagessl.casadellibro.com%2Fa%2Fl%2Ft7%2F11%2F9788493801311.jpg&amp;feedId=48869&amp;k=3d79de13a9fc8ed672db9b4990524df702c9f6ea" alt="Portada de «El corredor del laberinto»" width="84" height="126" loading="lazy" decoding="async">
 <h3>5. El corredor del laberinto</h3>
 <div class="book-meta">James Dashner · Nocturna</div>
 <p>Thomas despierta sin recuerdos en un claro rodeado por un laberinto lleno de criaturas, junto a otros chicos en la misma situación. Comparte con Axlin la vida dentro de unos muros y el misterio de lo que hay fuera.</p>
     <p class="book-buy"><a href="https://www.amazon.es/s?k=El+corredor+del+laberinto+James+Dashner&amp;i=stripbooks&amp;tag=letrasespanol-21" target="_blank" rel="sponsored nofollow noopener">Ver «El corredor del laberinto» en Amazon →</a> · <a href="https://www.awin1.com/cread.php?awinmid=21491&amp;awinaffid=3033279&amp;clickref=dm-libros-guardianes-de-la-ciudadela-en-orden&amp;ued=https%3A%2F%2Fwww.casadellibro.com%2F%3Fquery%3DEl%2520corredor%2520del%2520laberinto%2520James%2520Dashner" target="_blank" rel="sponsored nofollow noopener">en otra librería →</a></p>
   </div>
 <div class="book-item">
+<img class="book-cover" src="https://images2.productserve.com/?w=240&amp;h=360&amp;bg=white&amp;trim=5&amp;t=letterbox&amp;url=ssl%3Aimagessl.casadellibro.com%2Fa%2Fl%2Ft7%2F87%2F9788427201187.jpg&amp;feedId=48869&amp;k=6a47eb83d59e9879a6de51420e0c7ae1cfc9a4f3" alt="Portada de «Divergente»" width="84" height="126" loading="lazy" decoding="async">
 <h3>6. Divergente</h3>
 <div class="book-meta">Veronica Roth · Molino</div>
 <p>En un Chicago futuro dividido en facciones, Beatrice descubre que no encaja en ninguna. Menos fantasía y más distopía, pero con una sociedad que esconde secretos a quien vive dentro.</p>
