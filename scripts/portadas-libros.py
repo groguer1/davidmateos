@@ -38,6 +38,16 @@ MALAS = re.compile(r"\b(pack|estuche|lote|cuaderno|coleccionable|caja|box|cofre|
                    r"i|els|amb|dels|llibres|estoig|missio|vacances|bosc|esquirol|pizzes|dracs|petits|quina|nata|"
                    r"eta|misioa|eskola|pantasma|oihaneko|les|mes|mon|gat|boig|secret|bessones|do|d|kluba|ilargi|istorioa|lehertzeko|barrez|moduko|l|gauerdiko|festa|amulet|album|uhartea|maskoten|pasteis|perigosos)\b")
 
+# Ediciones en otra lengua con el mismo título que la castellana: el nombre no las delata y el feed
+# no trae el idioma, así que se vetan por ISBN. Añadir aquí cada una que se cuele (9/12/2026).
+ISBN_VETADOS = {
+    "9788412382051",  # Anna Kadabra, edición en euskera
+    "9788466145343",  # Finis Mundi, Cruïlla (catalán)
+    "9788413897400",  # Anna Kadabra 13. Perill a la mansió (catalán)
+}
+# Bloques de editoriales que solo publican en catalán (Cruïlla = 978-84-661, Estrella Polar = 978-84-1389).
+PREFIJOS_VETADOS = ("97884661", "978841389")  # Cruïlla y Estrella Polar
+
 def norm(s):
     s = unicodedata.normalize("NFD", html.unescape(s).lower())
     s = "".join(c for c in s if unicodedata.category(c) != "Mn")
@@ -92,6 +102,8 @@ def elegir(titulo, autor, idx):
         if MALAS.search(n) or not re.search(r"(^| )" + re.escape(t) + r"( |$)", n):
             continue
         if not r["ean"].startswith(("97884", "97913")):   # solo ediciones españolas
+            continue
+        if r["ean"] in ISBN_VETADOS or r["ean"].startswith(PREFIJOS_VETADOS):
             continue
         exacto = 0 if n == t else 1
         tomo1 = 0 if re.search(r"(^| )(1|01)( |$)", n[len(t):] if n.startswith(t) else n) else 1
