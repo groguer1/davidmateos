@@ -8,7 +8,6 @@
     { href: '/autor.html',             label: 'Sobre el autor' },
     { href: '/blog.html',              label: 'Blog' },
     { href: '/suscribete.html',        label: 'Suscríbete' },
-    { href: '/recursos-docentes.html', label: 'Para docentes' },
     { href: '/contacto.html',          label: 'Contacto' },
     { href: 'https://www.goodreads.com/author/show/7356842.David_Mateos', label: 'Goodreads', target: '_blank' },
   ];
