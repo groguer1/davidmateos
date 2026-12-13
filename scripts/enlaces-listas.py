@@ -34,6 +34,7 @@ SAGAS = {
  "libros-gatos-guerreros-en-orden": ("Los gatos guerreros", "Erin Hunter"),
  "libros-heartstopper-en-orden": ("", "Alice Oseman"),
  "libros-juegos-del-hambre-en-orden": ("", "Suzanne Collins"),
+ "libros-los-compas-en-orden": ("", ""),
  "libros-magic-animals-en-orden": ("Magic Animals", ""),
  "libros-manolito-gafotas-en-orden": ("", "Elvira Lindo"),
  "libros-perro-apestoso-en-orden": ("", "Colas Gutman"),
