@@ -23,6 +23,7 @@ SAGAS = {
  "libros-como-diario-de-greg": ("Diario de Greg", ""),
  "libros-como-fairy-oak": ("Fairy Oak", ""),
  "libros-como-geronimo-stilton": ("Geronimo Stilton", ""),
+ "libros-tea-stilton-en-orden": ("Tea Stilton", ""),
  "libros-como-isadora-moon": ("", ""),
  "libros-como-percy-jackson": ("Percy Jackson", "Rick Riordan"),
  "libros-como-wonder": ("", "R. J. Palacio"),
@@ -44,7 +45,8 @@ SAGAS = {
  "que-leer-si-le-gusto-los-futbolisimos": ("Los Futbolísimos", ""),
 }
 # Listas con <strong> que no son libros sueltos (colecciones, ediciones): se reconocen por su comienzo.
-NO_LIBRO = re.compile(r"^(La adaptación|La novela gráfica|El álbum|Trilogía|Bilogía)")
+# Y los consejos tipo «Si ya tiene muchos», que no son títulos (15/12/2026, se colaron en Tea Stilton).
+NO_LIBRO = re.compile(r"^(La adaptación|La novela gráfica|El álbum|Trilogía|Bilogía|Si |Para )")
 GUIA = '<p class="lista-compra">Toca un título para verlo en Amazon (enlaces de afiliado).</p>\n'
 CSS = ('.lista-compra { font-size: 0.88rem; margin: 0 0 0.5rem; }\n'
        'li > strong > a[rel~="sponsored"] { color: #a5600f; text-decoration: underline; }\n')
