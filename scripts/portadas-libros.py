@@ -14,7 +14,8 @@ Si duda, NO pone nada y lo lista: una portada equivocada es un dato falso.
 
   python3 scripts/portadas-libros.py --bajar           descarga el feed (65 MB) a /tmp
   python3 scripts/portadas-libros.py                    muestra lo que haría
-  python3 scripts/portadas-libros.py --aplicar [fich]   escribe (todas las páginas o una)
+  python3 scripts/portadas-libros.py --aplicar [fich]   escribe: las páginas nuevas o cambiadas sin subir (o la indicada)
+  python3 scripts/portadas-libros.py --todas [--aplicar]  todo el blog (revisar el diff: el feed cambia)
   python3 scripts/portadas-libros.py --sin-book-item [--aplicar]   páginas sin book-item: portada junto al botón
 Es idempotente: un libro que ya lleva portada se salta.
 """
@@ -106,6 +107,8 @@ def elegir(titulo, autor, idx):
         if r["ean"] in ISBN_VETADOS or r["ean"].startswith(PREFIJOS_VETADOS):
             continue
         exacto = 0 if n == t else 1
+        if exacto and not resto_valido(titulo, r["product_name"]):
+            continue
         tomo1 = 0 if re.search(r"(^| )(1|01)( |$)", n[len(t):] if n.startswith(t) else n) else 1
         especial = 1 if re.search(r"edicion|ed |lujo|deluxe|especial|pelicula|ilustrad", n) else 0
         stock = 0 if r["stock_status"] in ("Stock", "Disponibles") else 1
@@ -114,6 +117,29 @@ def elegir(titulo, autor, idx):
         return None, "no está en el feed"
     cands.sort(key=lambda c: c[:6])
     return cands[0][6], f"{len(cands)} candidatos"
+
+def resto_valido(titulo, nombre):
+    """Si el producto no se llama igual que el libro, lo que sigue al título tiene que ser el tomo 1
+    o un subtítulo («-», «:», «(», «.»). Nació el 16/12/2026: «Diario de Greg» cogía la portada de
+    «Diario de Greg 16» y «El Capitán Calzoncillos» la de «…y las aventuras de Superpañal»."""
+    t = norm(titulo)
+    crudo = html.unescape(nombre).strip()
+    # localizar el final del título dentro del nombre crudo, palabra a palabra
+    palabras, pos = t.split(), 0
+    base = norm(crudo)
+    if not base.startswith(t):
+        return False                      # el título va en medio: es otro libro que lo contiene
+    for w in palabras:
+        m = re.search(re.escape(w), unicodedata.normalize("NFD", crudo.lower()).encode("ascii", "ignore").decode()[pos:])
+        if not m:
+            return False
+        pos += m.end()
+    resto = crudo[pos:].strip()
+    if not resto:
+        return True
+    if re.match(r"0?1\b", resto):
+        return True                       # tomo 1
+    return resto[0] in "-–—:(.,"           # subtítulo
 
 def tag_img(r, titulo):
     # Awin deja pedir otro tamaño cambiando w y h (comprobado el 8/12): 2:3, como un libro.
@@ -181,6 +207,14 @@ def main():
     sueltos = [a for a in sys.argv[1:] if a.endswith(".html")]
     paginas = sueltos or sorted(f for f in glob.glob("blog/*.html") + glob.glob("*.html")
                                 if 'class="book-item"' in open(f, encoding="utf-8").read())
+    if not sueltos and "--todas" not in sys.argv:
+        # Por defecto, solo páginas nuevas o con cambios sin subir: las publicadas ya están revisadas
+        # a ojo y un feed nuevo no debe cambiarlas en silencio (16/12/2026). --todas para barrer el blog.
+        st = subprocess.run(["git", "status", "--porcelain", "--", "blog", "."], capture_output=True, text=True).stdout
+        vivas = {l[3:].strip().strip('"') for l in st.splitlines()}
+        paginas = [f for f in paginas if f in vivas]
+        if not paginas:
+            print("Ninguna página nueva o cambiada. Para revisar todo el blog: --todas"); return
     todos = {p: list(libros(p)) for p in paginas}
     apellidos = {w for ls in todos.values() for t, c in ls for w in autor_de(t, c).split()[-1:]}
     idx = cargar(apellidos)
