@@ -8,7 +8,7 @@ import glob, re, sys
 INI, FIN = "<!-- NAVIDAD-INI -->", "<!-- NAVIDAD-FIN -->"
 BLOQUE = (INI + '\n<p style="border:1px solid rgba(0,0,0,.14);border-left:4px solid #a5600f;border-radius:6px;padding:.9rem 1.1rem;margin:1.6rem 0;">'
           '<strong>¿Es para regalar en Navidad o Reyes?</strong> Aquí tienes '
-          '<a href="post-20.html" style="color:#a5600f;font-weight:600;">31 libros para regalar a niños y adolescentes, por edades</a>.</p>\n' + FIN + '\n')
+          '<a href="post-20.html" style="color:#a5600f;font-weight:600;">32 libros para regalar a niños y adolescentes, por edades</a>.</p>\n' + FIN + '\n')
 FUERA = {"post-20.html", "lecturas-primero-eso.html", "mi-hijo-adolescente-no-quiere-leer.html",
          "libros-para-leer-en-clase-secundaria.html", "post-29.html", "post-27.html"}
 n = 0
