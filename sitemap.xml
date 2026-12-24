@@ -6,7 +6,7 @@
     <loc>https://davidmateos.com/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
 
   <!-- Secciones principales -->
@@ -14,25 +14,25 @@
     <loc>https://davidmateos.com/libros.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-11-27</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/autor.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-10-12</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/recursos-docentes.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-08-08</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/guia-fomento-lector/</loc>
@@ -44,73 +44,73 @@
     <loc>https://davidmateos.com/recursos/taller-escritura-creativa/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/recursos/rubrica-evaluacion-lectora/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/recursos/kit-evaluar-sin-examen/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-08-02</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/recursos/fichas-comprension-por-niveles/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/recursos/kit-club-lectura/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/recursos/plan-lector-aula/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-08-08</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/recursos/pack-tertulia-dialogica/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-08-04</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/recursos/guia-calan-kennett/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-08-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/recursos/guia-lectura-valentina-roca/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/recursos/secuencia-didactica-novela-misterio/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/suscribete.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-08-15</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/contacto.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-07-11</lastmod>
   </url>
 
   <!-- Colecciones de libros -->
@@ -118,19 +118,19 @@
     <loc>https://davidmateos.com/valentina-coleccion.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/valentina-roca-orden-de-lectura/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-11-27</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/calan-coleccion.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <lastmod>2026-07-26</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
 
   <!-- Libros individuales -->
@@ -138,61 +138,61 @@
     <loc>https://davidmateos.com/libro-valentina-gambito.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-11-27</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/libro-valentina-fantasma.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-07-28</lastmod>
+    <lastmod>2026-11-27</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/libro-valentina-collar.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-07-28</lastmod>
+    <lastmod>2026-11-27</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/libro-valentina-arana.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-07-28</lastmod>
+    <lastmod>2026-11-27</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/libro-calan-colgante.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-11-27</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/libro-calan-tallos.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-11-27</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/libro-calan-galerias.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-11-27</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/libro-camino.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-11-27</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/libro-personas.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-11-27</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/libro-piel-hielo.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-11-27</lastmod>
   </url>
 
   <!-- Blog posts -->
@@ -200,55 +200,55 @@
     <loc>https://davidmateos.com/blog/que-leer-si-le-gusto-los-futbolisimos.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-detective-protagonista-femenina.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-08-08</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-como-amanda-black.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-08-08</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-misterio-ninos-12-anos.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-08-08</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-misterio-ninos-10-anos.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-07-26</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/lecturas-primero-eso.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/mi-hijo-adolescente-no-quiere-leer.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-07-19</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-01.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-07-19</lastmod>
+    <lastmod>2026-08-02</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-02.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-07-21</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-03.html</loc>
@@ -260,7 +260,7 @@
     <loc>https://davidmateos.com/blog/post-04.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-07-22</lastmod>
+    <lastmod>2026-08-02</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-05.html</loc>
@@ -272,19 +272,19 @@
     <loc>https://davidmateos.com/blog/post-06.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-07-23</lastmod>
+    <lastmod>2026-08-02</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-07.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-08.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-07-28</lastmod>
+    <lastmod>2026-09-10</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-09.html</loc>
@@ -296,7 +296,7 @@
     <loc>https://davidmateos.com/blog/post-10.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-11.html</loc>
@@ -308,13 +308,13 @@
     <loc>https://davidmateos.com/blog/post-12.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-13.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-08-01</lastmod>
+    <lastmod>2026-08-19</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-14.html</loc>
@@ -326,13 +326,13 @@
     <loc>https://davidmateos.com/blog/post-15.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-08-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
 <url>
     <loc>https://davidmateos.com/blog/post-16.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-07-26</lastmod>
+    <lastmod>2026-08-14</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-17.html</loc>
@@ -362,7 +362,7 @@
     <loc>https://davidmateos.com/blog/post-21.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-22.html</loc>
@@ -380,31 +380,31 @@
     <loc>https://davidmateos.com/blog/post-24.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-26.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-27.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-28.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-29.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2026-12-09</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-30.html</loc>
@@ -428,7 +428,7 @@
     <loc>https://davidmateos.com/blog/post-33.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-07-11</lastmod>
+    <lastmod>2026-08-14</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-34.html</loc>
@@ -440,95 +440,95 @@
     <loc>https://davidmateos.com/blog/post-35.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-08-18</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-36.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-08-19</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-37.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-08-22</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-38.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-08-23</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/post-39.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
-    <lastmod>2026-08-15</lastmod>
+    <lastmod>2026-08-24</lastmod>
   </url>
 
 <url>
   <loc>https://davidmateos.com/blog/post-40.html</loc>
   <changefreq>yearly</changefreq>
   <priority>0.6</priority>
-  <lastmod>2026-07-08</lastmod>
+  <lastmod>2026-12-19</lastmod>
 </url>
 <url>
   <loc>https://davidmateos.com/blog/post-41.html</loc>
   <changefreq>yearly</changefreq>
   <priority>0.6</priority>
-  <lastmod>2026-07-08</lastmod>
+  <lastmod>2026-08-26</lastmod>
 </url>
 
 <url>
 <loc>https://davidmateos.com/blog/programas-para-escribir-novela.html</loc>
 <changefreq>yearly</changefreq>
 <priority>0.6</priority>
-<lastmod>2026-08-12</lastmod>
+<lastmod>2026-12-11</lastmod>
 </url>
 
 <url>
 <loc>https://davidmateos.com/blog/herramientas-ia-escritores-novela.html</loc>
 <changefreq>yearly</changefreq>
 <priority>0.6</priority>
-<lastmod>2026-08-11</lastmod>
+<lastmod>2026-12-11</lastmod>
 </url>
 
 <url>
 <loc>https://davidmateos.com/blog/libros-para-leer-en-clase-secundaria.html</loc>
 <changefreq>yearly</changefreq>
 <priority>0.6</priority>
-<lastmod>2026-08-13</lastmod>
+<lastmod>2026-12-08</lastmod>
 </url>
 <url>
 <loc>https://davidmateos.com/blog/post-43.html</loc>
 <changefreq>yearly</changefreq>
 <priority>0.6</priority>
-<lastmod>2026-07-14</lastmod>
+<lastmod>2026-08-28</lastmod>
 </url>
 <url>
 <loc>https://davidmateos.com/blog/post-46.html</loc>
 <changefreq>yearly</changefreq>
 <priority>0.6</priority>
-<lastmod>2026-09-10</lastmod>
+<lastmod>2026-09-23</lastmod>
 </url>
 <url>
 <loc>https://davidmateos.com/blog/post-45.html</loc>
 <changefreq>yearly</changefreq>
 <priority>0.6</priority>
-<lastmod>2026-09-13</lastmod>
+<lastmod>2026-09-23</lastmod>
 </url>
 <url>
 <loc>https://davidmateos.com/blog/post-44.html</loc>
 <changefreq>yearly</changefreq>
 <priority>0.6</priority>
-<lastmod>2026-08-25</lastmod>
+<lastmod>2026-08-29</lastmod>
 </url>
 <url>
 <loc>https://davidmateos.com/blog/post-42.html</loc>
 <changefreq>yearly</changefreq>
 <priority>0.6</priority>
-<lastmod>2026-07-08</lastmod>
+<lastmod>2026-08-27</lastmod>
 </url>
 <url>
 <loc>https://davidmateos.com/blog/valentina-roca-edad-recomendada.html</loc>
@@ -546,247 +546,247 @@
 <loc>https://davidmateos.com/blog/plan-lector-infantil.html</loc>
 <changefreq>yearly</changefreq>
 <priority>0.6</priority>
-<lastmod>2026-09-13</lastmod>
+<lastmod>2026-09-23</lastmod>
 </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-como-percy-jackson.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-como-diario-de-greg.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-09-26</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-como-invisible-eloy-moreno.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-10-01</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-como-geronimo-stilton.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-como-isadora-moon.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-como-anna-kadabra.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-como-wonder.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/kika-superbruja-libros-edad.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-boni-vs-mono-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-10-21</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-woodwalkers-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-10-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-gatos-guerreros-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-como-fairy-oak.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-10-16</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-juegos-del-hambre-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/bajo-la-misma-estrella-edad-libros-parecidos.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-ana-de-las-tejas-verdes-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-guardianes-de-la-ciudadela-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-escuela-de-monstruos-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-enola-holmes-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-heartstopper-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-seis-de-cuervos-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-agus-y-los-monstruos-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-magic-animals-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-dani-y-evan-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-eragon-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-alas-de-fuego-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-cronicas-de-narnia-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-manolito-gafotas-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-perro-apestoso-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-unicornia-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-capitan-calzoncillos-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-tea-stilton-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-tom-gates-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-las-ratitas-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-diario-de-nikki-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-los-compas-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-la-quinta-ola-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-divergente-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-el-juego-de-ender-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-crepusculo-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-cazadores-de-sombras-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/que-leo-despues.html</loc>
