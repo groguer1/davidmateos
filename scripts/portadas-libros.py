@@ -58,7 +58,13 @@ def bajar():
     k = json.load(open(CRED))["awin"]["feed_apikey"]
     url = (f"https://productdata.awin.com/datafeed/download/apikey/{k}/fid/48869/format/csv/language/es/"
            f"delimiter/%2C/compression/gzip/columns/{urllib.parse.quote(COLS, safe='')}/")
-    subprocess.run(["curl", "-s", "-o", FEED, url], check=True)
+    tmp = FEED + ".tmp"
+    subprocess.run(["curl", "-s", "-m", "600", "-o", tmp, url], check=True)
+    # Awin a veces contesta un JSON de error con otro formato (27/12/2026): no pisar el catálogo bueno.
+    if open(tmp, "rb").read(2) != b"\x1f\x8b":
+        os.remove(tmp)
+        sys.exit("Awin no ha dado el catálogo (error suyo). Repetir más tarde: --bajar y --aplicar.")
+    os.replace(tmp, FEED)
     print("Feed descargado en", FEED, os.path.getsize(FEED), "bytes")
 
 def libros(ruta):
