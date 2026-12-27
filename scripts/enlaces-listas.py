@@ -15,6 +15,7 @@ TAG = "letrasespanol-21"
 # página: (texto delante del título, texto detrás). El título se busca con esos dos añadidos.
 SAGAS = {
  "kika-superbruja-libros-edad": ("", "Knister"),
+ "libros-holly-jackson-en-orden": ("", "Holly Jackson"),
  "libros-agus-y-los-monstruos-en-orden": ("Agus y los monstruos", ""),
  "libros-alas-de-fuego-en-orden": ("Alas de fuego", "Tui T. Sutherland"),
  "libros-ana-de-las-tejas-verdes-en-orden": ("", "L. M. Montgomery"),
