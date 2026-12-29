@@ -16,6 +16,7 @@ TAG = "letrasespanol-21"
 SAGAS = {
  "kika-superbruja-libros-edad": ("", "Knister"),
  "libros-holly-jackson-en-orden": ("", "Holly Jackson"),
+ "libros-una-herencia-en-juego-en-orden": ("", "Jennifer Lynn Barnes"),
  "libros-agus-y-los-monstruos-en-orden": ("Agus y los monstruos", ""),
  "libros-alas-de-fuego-en-orden": ("Alas de fuego", "Tui T. Sutherland"),
  "libros-ana-de-las-tejas-verdes-en-orden": ("", "L. M. Montgomery"),
@@ -47,7 +48,7 @@ SAGAS = {
 }
 # Listas con <strong> que no son libros sueltos (colecciones, ediciones): se reconocen por su comienzo.
 # Y los consejos tipo «Si ya tiene muchos», que no son títulos (15/12/2026, se colaron en Tea Stilton).
-NO_LIBRO = re.compile(r"^(La adaptación|La novela gráfica|El álbum|Trilogía|Bilogía|Si |Para )")
+NO_LIBRO = re.compile(r"^(La adaptación|La novela gráfica|El álbum|Trilogía|Bilogía|Si |Para |(Primera|Segunda|Tercera|Cuarta|Quinta)( y última)? temporada)")
 GUIA = '<p class="lista-compra">Toca un título para verlo en Amazon (enlaces de afiliado).</p>\n'
 CSS = ('.lista-compra { font-size: 0.88rem; margin: 0 0 0.5rem; }\n'
        'li > strong > a[rel~="sponsored"] { color: #a5600f; text-decoration: underline; }\n')
