@@ -6,7 +6,7 @@
     <loc>https://davidmateos.com/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
 
   <!-- Secciones principales -->
@@ -26,7 +26,7 @@
     <loc>https://davidmateos.com/blog.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/recursos-docentes.html</loc>
@@ -471,7 +471,7 @@
   <loc>https://davidmateos.com/blog/post-40.html</loc>
   <changefreq>yearly</changefreq>
   <priority>0.6</priority>
-  <lastmod>2026-12-19</lastmod>
+  <lastmod>2026-12-29</lastmod>
 </url>
 <url>
   <loc>https://davidmateos.com/blog/post-41.html</loc>
@@ -654,7 +654,7 @@
     <loc>https://davidmateos.com/blog/libros-enola-holmes-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-heartstopper-en-orden.html</loc>
@@ -666,7 +666,7 @@
     <loc>https://davidmateos.com/blog/libros-seis-de-cuervos-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-agus-y-los-monstruos-en-orden.html</loc>
@@ -774,7 +774,7 @@
     <loc>https://davidmateos.com/blog/libros-holly-jackson-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-divergente-en-orden.html</loc>
@@ -810,18 +810,18 @@
     <loc>https://davidmateos.com/blog/libros-blue-jeans-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-five-nights-at-freddys-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://davidmateos.com/blog/libros-como-entrenar-a-tu-dragon-en-orden.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-29</lastmod>
   </url>
 </urlset>
