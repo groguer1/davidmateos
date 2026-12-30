@@ -16,6 +16,7 @@ TAG = "letrasespanol-21"
 SAGAS = {
  "kika-superbruja-libros-edad": ("", "Knister"),
  "libros-holly-jackson-en-orden": ("", "Holly Jackson"),
+ "libros-powerless-en-orden": ("", "Lauren Roberts"),
  "libros-una-herencia-en-juego-en-orden": ("", "Jennifer Lynn Barnes"),
  "libros-agus-y-los-monstruos-en-orden": ("Agus y los monstruos", ""),
  "libros-alas-de-fuego-en-orden": ("Alas de fuego", "Tui T. Sutherland"),
